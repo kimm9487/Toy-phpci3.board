@@ -1,0 +1,12 @@
+{
+  "intelephense.environment.phpVersion": "8.2.12",
+  "intelephense.files.exclude": [
+    "**/.git/**",
+    "**/vendor/**",
+    "**/system/**"
+  ],
+  "intelephense.diagnostics.undefinedProperties": false,
+  "intelephense.diagnostics.undefinedMethods": false,
+  "intelephense.diagnostics.undefinedFunctions": false,
+  "intelephense.diagnostics.undefinedVariables": false
+}
